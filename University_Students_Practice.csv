@@ -1,0 +1,28 @@
+StudentID,Faculty,EnrollmentDate,Status
+1001,Engineering,2024-09-15,Active
+1002,Computer Science,2023-09-17,Active
+1003,engineering,2024-09-15,Active
+1003,engineering,2024-09-15,Active
+1004,Pharmacy,2022-09-18,Withdrawn
+1005,CS,2024-09-15,Active
+1006,Pharmacy,2023-09-17,Active
+1007,Dentistry,2021-09-19,Graduated
+1008,Management,2024-09-15,Active
+1009, Management ,2023-09-17,Active
+1010,Computer Science,2022-09-18,Active
+1011,Dentistry,2024-09-15,Active
+1012,Pharmacy,2021-09-19,Graduated
+1013,Engineering,2023-09-17,Withdrawn
+1014,CS,2024-09-15,Active
+1015,Management,2021-09-19,Graduated
+1016,Dentistry,2023-09-17,Active
+1017,Pharmacy,2024-09-15,Active
+1018,Engineering,2024-09-15,Active
+1019,Computer Science,2021-09-19,Graduated
+1020,Management,2024-09-15,Active
+1020,Management,2024-09-15,Active
+1021,,2024-09-15,Active
+1022,Dentistry,,Active
+1023,Pharmacy,2023-09-17, active 
+1024,Engineering,2022-09-18,Withdrawn
+1025,Computer Science,2024-09-15,Active
